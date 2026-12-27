@@ -7,7 +7,7 @@ how the code is organized before you make a larger change.
 
 Prerequisites:
 
-- Go 1.26. `go.mod` declares `go 1.26.0` with `toolchain go1.26.11`; a newer local
+- Go 1.26. `go.mod` declares `go 1.26.0` with `toolchain go1.26.12`; a newer local
   Go downloads that toolchain automatically.
 - Docker with BuildKit, to build the image.
 - GNU Make.
